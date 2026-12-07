@@ -2,8 +2,8 @@
 class PicoLinkHelper < Formula
   desc "Now-playing helper for the Pico Link USB-to-Bluetooth audio dongle"
   homepage "https://github.com/coroiu/pico-link"
-  url "https://github.com/coroiu/pico-link/releases/download/helper-v0.1.0/pico-link-helper-0.1.0-macos-universal.tar.gz"
-  sha256 "b61d61e898702f7806777bd5f2e667f3fd554c495d99f833bb531d3c629b691b"
+  url "https://github.com/coroiu/pico-link/releases/download/helper-v0.2.0/pico-link-helper-0.2.0-macos-universal.tar.gz"
+  sha256 "72cfa19345949a08f46d4841678fad8de28fd3ad97bf3eb2be017de65f0a2f50"
   license "PolyForm-Noncommercial-1.0.0"
 
   depends_on :macos
